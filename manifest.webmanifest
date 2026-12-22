@@ -1,0 +1,30 @@
+{
+  "name": "CookMate – Smart Indian Kitchen Companion",
+  "short_name": "CookMate",
+  "description": "Authentic Indian recipes, Pantry Match, Kitchen Rescue, and offline-ready Cooking Mode.",
+  "start_url": "./index.php",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFFAF5",
+  "theme_color": "#2F5D4E",
+  "icons": [
+    {
+      "src": "./assets/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
